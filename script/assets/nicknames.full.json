@@ -322,6 +322,12 @@
         "github": "mattgarrish"
     },
     {
+        "name": "Max Gendler",
+        "nick": [
+            "gendler"
+        ]
+    },
+    {
         "nick": [
             "Michael_Goodman"
         ],
@@ -600,6 +606,12 @@
         "name": "Jonas Lillqvist"
     },
     {
+        "name": "Niklas Lindström",
+        "nick": [
+            "niklas"
+        ]
+    },
+    {
         "nick": [
             "cmaden",
             "cmaden2",
@@ -731,6 +743,12 @@
         "github": "gregoriopellegrino"
     },
     {
+        "name": "Samuel Petit",
+        "nick": [
+            "samuel"
+        ]
+    },
+    {
         "nick": [],
         "name": "David Pham"
     },
@@ -784,6 +802,7 @@
     },
     {
         "nick": [
+            "MilenaRisi",
             "milena"
         ],
         "name": "Milena Risi"
@@ -1079,21 +1098,5 @@
             "brent",
             "brentz"
         ]
-    },
-	{
-		"name": "Samuel Petit",
-		"nick": [
-			"samuel"
-		]
-	},
-	{
-		"name": "Niklas Lindström",
-		"nick" : [
-			"niklas"
-		]
-	},
-	{
-		"name": "Max Gendler",
-		"nick" : ["gendler"]
-	}
+    }
 ]
