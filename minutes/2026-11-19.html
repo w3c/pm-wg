@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang=en>
+<head>
+<meta charset=utf-8>
+<title>Publishing Maintenance Working Group &ndash; 19 November 2026</title>
+<meta name=viewport content="width=device-width">
+<link rel="stylesheet" type="text/css" title="2018" href="https://www.w3.org/StyleSheets/scribe2/public.css">
+<link rel="alternate stylesheet" type="text/css" title="2004" href="https://www.w3.org/StyleSheets/base.css">
+<link rel="alternate stylesheet" type="text/css" title="2004" href="https://www.w3.org/StyleSheets/public.css">
+<link rel="alternate stylesheet" type="text/css" title="2004" href="https://www.w3.org/2004/02/minutes-style.css">
+<link rel="alternate stylesheet" type="text/css" title="Fancy" href="https://www.w3.org/StyleSheets/scribe2/fancy.css">
+<link rel="alternate stylesheet" type="text/css" title="Typewriter" href="https://www.w3.org/StyleSheets/scribe2/tt-member.css">
+</head>
+
+<body>
+<header>
+<p><a href="https://www.w3.org/"><img src="https://www.w3.org/StyleSheets/TR/2016/logos/W3C" alt=W3C border=0 height=48 width=72></a></p>
+
+<h1>Publishing Maintenance Working Group</h1>
+<h2>19 November 2026</h2>
+
+<nav id=links>
+<a href="https://www.w3.org/mid/6C3E95BD-30F3-4C8D-AE67-04EB9D9185CA@neustudio.com"><img alt="Agenda." title="Agenda" src="https://www.w3.org/StyleSheets/scribe2/chronometer.png"></a>
+<a href="https://www.w3.org/2026/11/19-pmwg-irc"><img alt="IRC log." title="IRC log" src="https://www.w3.org/StyleSheets/scribe2/text-plain.png"></a>
+</nav>
+</header>
+
+<div id=prelims>
+<div id=attendees>
+<h2>Attendees</h2>
+<dl class=intro>
+<dt>Present</dt><dd>ajellinek, Dale, dlazin, duga, fukushima, gautierchomel_, GeorgeK, gpellegrino, Hadrien, ivan, MasakazuKitahara, mattg, shiestyle, sueneu, toshiakikoike</dd>
+<dt>Regrets</dt><dd>-</dd>
+<dt>Chair</dt><dd>brady</dd>
+<dt>Scribe</dt><dd>duga, seneu</dd>
+</dl>
+</div>
+
+<nav id=toc>
+<h2>Contents</h2>
+<ol>
+<li><a href="#7fdb">End of year meeting schedule</a></li>
+<li><a href="#b583">Bologna Face to Face meeting proposal</a></li>
+<li><a href="#ea2a">4.2.5: parsing a file path does not percent-encode &quot;%&quot;, so content URLs don't match</a></li>
+<li><a href="#13f5">Feature Request: Native support for Facing-Page / Parallel Text layouts with synchronized paragraph alignment in EPUB</a></li>
+<li><a href="#c739">Metadata for fixed layout types</a></li>
+</ol>
+</nav>
+</div>
+
+<main id=meeting class=meeting>
+<h2>Meeting minutes</h2>
+<section></section>
+
+<section>
+<h3 id=7fdb>End of year meeting schedule</h3>
+<p id=0ff2 class="phone s01"><cite>gautierchomel_:</cite> Maybe don't scribe personal info, like holidays, so we don't leak personal schedules</p>
+<p id=4c42 class="phone s02"><cite>sueneu:</cite> Good idea, let's do that<br>
+<span id=9d68>… so we have canceled next week for Thanksgiving in the US</span><br>
+<span id=ca5e>… others?</span></p>
+<p id=bf4a class="phone s03"><cite>GeorgeK:</cite> Christmas?</p>
+<p id=35bb class="phone s02"><cite>sueneu:</cite> So no meeting on the 24th<br>
+<span id=96a9>… so thanksgiving, christmas eve, and new years eve canceled</span></p>
+<p id=ffff class="phone s04"><cite>Duga:</cite> Duga: Do we want to cancel the first meeting in January? Are there holidays in Japan?</p>
+<p id=5341 class="phone s02"><cite>sueneu:</cite> Ok, so no one thinks we should skip that?<br>
+<span id=cd16>… shiestyle is there anything going on in Japan then?</span></p>
+<p id=00e9 class="phone s05"><cite>shiestyle:</cite> No, not that day</p>
+</section>
+
+<section>
+<h3 id=b583>Bologna Face to Face meeting proposal</h3>
+<p id=c1c4 class="phone s02"><cite>sueneu:</cite> gautierchomel_ has offered a F2F in Bologna, can you tell us more? We seem ok with it</p>
+<p id=3750 class="phone s01"><cite>gautierchomel_:</cite> It is not the Bologna book fair, but we will have a lot of DPUB people there who work with EPUB files<br>
+<span id=fbd2>… the main event is digital publishing summit, June 8 and 9</span><br>
+<span id=f78a>… The Wednesday afternoon there is an elearning event that is free to attend</span><br>
+<span id=b74c>… So it is a good place to meet EPUB people</span><br>
+<span id=d0f3>… We have a big room for the event, but we can also have a smaller room, meant for conferences, so it is set up for a hybrid meeting</span><br>
+<span id=fb6c>… it can handle 30 to 40</span><br>
+<span id=ec3f>… EDRLab will cover the cost, and will invite the chairs to the summit</span><br>
+<span id=c559>… We had a region dev day planned for after the event, but we can move it to the following Monday</span></p>
+<p id=051b class="phone s02"><cite>sueneu:</cite> What do you need at this time?</p>
+<p id=e338 class="phone s01"><cite>gautierchomel_:</cite> We need to know ASAP so we can get the room<br>
+<span id=7523>… And if it is taken we would need to find somewhere else, which is possible, lots of places in Bologna</span></p>
+<p id=fb6a class="phone s06"><cite>ivan:</cite> There was no strong opposition, I think we can accept the offer and announce it<br>
+<span id=b7a5>… I expect we will get 6 or 7 from the main group, maybe a little more. I think we should say yes</span></p>
+<p id=40f8 class="phone s02"><cite>sueneu:</cite> Is that enough for you gautierchomel_?</p>
+<p id=c591 class="phone s01"><cite>gautierchomel_:</cite> Yes, perfect</p>
+</section>
+
+<section>
+<h3 id=ea2a>4.2.5: parsing a file path does not percent-encode &quot;%&quot;, so content URLs don't match</h3>
+<p id=82dc class=irc><cite>&lt;sueneu&gt;</cite> <a href="https://github.com/w3c/epub-specs/issues/3116">w3c/<wbr>epub-specs#3116</a></p>
+<p id=bcd1 class="phone s02"><cite>sueneu:</cite> This is from someone who writes an epub tester, and they are finding encoding problems leading to double counting files</p>
+<p id=f9ad class="phone s07"><cite>mattg:</cite> It looks like there is an equality test to see if the URLs are equal<br>
+<span id=eafe>… URL spec doesn't define normalization for URLs when comparing</span><br>
+<span id=2f59>… largely because browsers properly normalize already</span><br>
+<span id=a18a>… at least that was mostly what I understood.</span><br>
+<span id=0f57>… I am not sure if this is an implementation detail which we shouldn't take up in the spec. Or maybe we should say to normalize them first</span><br>
+<span id=fdfc>… I am not comfortable offering a solution</span><br>
+<span id=e97b>… But maybe just say to normalize before comparing</span></p>
+<p id=66ab class="phone s06"><cite>ivan:</cite> Does it mean you can have 2 URLs become the same when you normalize?</p>
+<p id=4dbe class="phone s07"><cite>mattg:</cite> Yeah, that is kind of what the URL standard assumes. But it doesn't require using them. So if one is percent encoded and the other isn't that is a problem<br>
+<span id=d423>… but it seems like a system should know the encoding of the URLs and compare them properly</span></p>
+<p id=10000 class="phone s04"><cite>duga:</cite> should we give Romain a chance to review this, since it isn't urgent?</p>
+<p id=f5c6 class="phone s07"><cite>mattg:</cite> Absolutely<br>
+<span id=e78a>… He will definitely know, I will send him an email</span></p>
+</section>
+
+<section>
+<h3 id=13f5>Feature Request: Native support for Facing-Page / Parallel Text layouts with synchronized paragraph alignment in EPUB</h3>
+<p id=7b2a class=irc><cite>&lt;shiestyle&gt;</cite> <a href="https://github.com/w3c/epub-specs/issues/3104">w3c/<wbr>epub-specs#3104</a></p>
+<p id=03c9 class="phone s02"><cite>sueneu:</cite> This is for parallel text for interleaved text<br>
+<span id=1709>… I read this as purely visual, but that isn't right</span></p>
+<p id=b235 class="phone s08"><cite>Hadrien:</cite> This is common and has been raised a few times<br>
+<span id=396a>… there are many examples</span><br>
+<span id=8b8f>… bilingual editions, etc</span><br>
+<span id=cec4>… You don't want me to name this - we know what it is called</span><br>
+<span id=47dd>… one issue we have and need to tackle is that there is only one reading order</span><br>
+<span id=8a6c>… e.g. there is text, and maybe bonus audio that follows that order</span><br>
+<span id=330d>… but it isn't really true, you may only ever listen to it and never see the text</span><br>
+<span id=5847>… So for some of these you could have multiple orders, not necessarily synced since you may only want one order</span><br>
+<span id=ad2e>… This keeps coming up, we need to explore some solutions</span></p>
+<p id=82a6 class="phone s04"><cite>duga:</cite> the alternative is to find a reasonable place for it to live, it might be in sync media or somewhere else<br>
+<span id=29b0>… there's the reading order issue, which is EPUB, but if we are talking about actively syncing two pieces of text at the sentence level, it doesn't feel epub specific</span><br>
+<span id=28e4>… would it make sense to move the portions that are aligning two html documents to synchronized media</span></p>
+<p id=b037 class="phone s06"><cite>ivan:</cite> I am very practical - it is clear this is a valid use case<br>
+<span id=9d88>… we have to say something</span><br>
+<span id=a6bb>… obviously this can't be done in the current charter. So is it something we want to postpone to the next charter, or to some point in the future?</span><br>
+<span id=e60e>… and if we want it for the next charter, and it isn't covered, then we need to add is ASAP</span><br>
+<span id=8895>… So should we add it, and if so what should we add?</span></p>
+<p id=10001 class="phone s08"><cite>Hadrien:</cite> Different example - in Japan there are PDFs that are rasterized and converted to fixed layout<br>
+<span id=7a76>… They also have HTML. They could align these, they don't know how to do it today</span><br>
+<span id=342c>… Another supplier is hacking around EPUB to get alignment</span><br>
+<span id=b053>… This is not an alternate reading order. These are synchronized</span></p>
+<p id=402c class="phone s07"><cite>mattg:</cite> When we talk with APA, they also bring up interlinear<br>
+<span id=bf21>… These really aren't solved. And we would need to at least get help from other groups to fully solve the problem</span></p>
+<p id=10002 class="phone s03"><cite>GeorgeK:</cite> +1 to mattg. Are there publishers that specialize in language training text books that could help us out?</p>
+<p id=20fb class="phone s08"><cite>Hadrien:</cite> I don't know about that, but for newspapers and magazines I could bring two orgs to the table</p>
+<p id=a3a4 class="phone s01"><cite>gautierchomel_:</cite> I have some examples. Like oriental poetry with French translation<br>
+<span id=8bd2>… We discussed this in the CG in Feb, it is not a solved issue</span><br>
+<span id=17bc>… maybe what we did in the CG was too broad</span><br>
+<span id=cba2>… I would need to look back</span><br>
+<span id=ab89>… and will put it on my todo list</span></p>
+<p id=9273 class="phone s05"><cite>shiestyle:</cite> For his use case, we should discuss this at the CG or BG for market needs, etc<br>
+<span id=5120>… technically I understand the issues, but we need a bigger discussion around it</span></p>
+<p id=4e1d class="phone s06"><cite>ivan:</cite> I think this is a CG issue.<br>
+<span id=56c1>… I just got an email saying the charter is accepted</span><br>
+<span id=8b54>… so unless I am stopped, we will push forward with the current charter</span></p>
+<p id=a874 class="phone s08"><cite>Hadrien:</cite> So to shiestyle, for business need, for newspapers and magazines, this is huge<br>
+<span id=317a>… they are already hacking epub</span><br>
+<span id=6831>… I can reach out and get examples, but they are in copyright, so it might be hard to share</span><br>
+<span id=88ed>… but I can document what they do</span><br>
+<span id=6a1e>… back to charter, this is related to some items. e.g. media overlays is related</span><br>
+<span id=c2d8>… so this is under the same umbrella as defining an audio reading order</span><br>
+<span id=064c>… so I am not too worried about the charter</span><br>
+<span id=7bf0>… if we want to work on it we could</span><br>
+<span id=7979>… I think there is value to discuss in the CG</span><br>
+<span id=b5c8>… If we target specific industries it can be very manageable. There are real things missing.</span><br>
+<span id=0208>… but I am not worried about charter</span></p>
+<p id=10003 class="phone s02"><cite>sueneu:</cite> For the charter I think we have a path from the CG<br>
+<span id=0454>… via incubation</span></p>
+<p id=2be5 class="phone s06"><cite>ivan:</cite> OK, I will go ahead as planned<br>
+<span id=2313>… for members, the AC rep can request changes to the scope</span><br>
+<span id=0639>… so that is another way to add it</span><br>
+<span id=872b>… Should we label this as postponed in the issue? I think so</span></p>
+<p id=cf01 class="phone s02"><cite>sueneu:</cite> Ok</p>
+<p id=c276 class="phone s03"><cite>GeorgeK:</cite> Title 2 of the ADA requires a11y. So I think it is important to figure something out here<br>
+<span id=bbe1>… CG creating best practices would even be ok, just so publishers know how to do this</span></p>
+</section>
+
+<section>
+<h3 id=c739>Metadata for fixed layout types</h3>
+<p id=4f28 class="phone s03"><cite>GeorgeK:</cite> On a different topic, with the charter I assume we can add metadata. I think we need to differentiate types of fixed layout, md should be able do that<br>
+<span id=188c>… currently we can't tell the difference between fxl and comics</span></p>
+<p id=2dc4 class="phone s06"><cite>ivan:</cite> Yes, metadata is on the list</p>
+<p id=9ba5 class="phone s08"><cite>Hadrien:</cite> to GeorgeK point, we can do it with access mode today<br>
+<span id=ee76>… they aren't easy to work with, but possible</span></p>
+<p id=510e class=irc><cite>&lt;Hadrien&gt;</cite> <a href="https://github.com/w3c-cg/publishingcg/issues/108">w3c-cg/<wbr>publishingcg#108</a></p>
+<p id=6346 class="phone s08"><cite>Hadrien:</cite> In the CG, we have an open issue on how publishers identify comics<br>
+<span id=f9ca>… I have mixed feelings about that metadata, but I want to point out that it exists, and we are exploring how it is used</span></p>
+<p id=f314 class="phone s02"><cite>sueneu:</cite> GeorgeK I know Amazon has metadata for this, so at least one vendor is doing it.<br>
+<span id=3473>… I can look it up and send it to you</span></p>
+<p id=fb36 class="phone s03"><cite>GeorgeK:</cite> That would be great</p>
+<p id=f67e class="phone s08"><cite>Hadrien:</cite> I will point out this isn't part of the spec</p>
+<p id=9ece class="phone s03"><cite>GeorgeK:</cite> I undestand access mode, but I think it would be easier if we had a way to say this is text based fxl, and that this version can be auto converted<br>
+<span id=e06a>… and the third piece is this is image based comics</span><br>
+<span id=0756>… that way we can tell what we have to do with that content before serving when there are specific a11y needs</span><br>
+<span id=302a>… and we probably need something that says it is comics with a11y layer</span></p>
+<p id=a070 class="phone s02"><cite>sueneu:</cite> AOB?</p>
+<p id=135c class="phone s08"><cite>Hadrien:</cite> It is tricky converting fxl. So there is text, but maybe not in the right order. What images are important? Then there is the authoring issue, which may require stitching things together<br>
+<span id=83bf>… then there are split sentences across documents</span><br>
+<span id=c81b>… we have worked on this a lot in Readium, but it is tricky</span><br>
+<span id=99f4>… The discussion around reflowable variant is useful</span><br>
+<span id=f8c2>… we won't always be able to auto generate it</span></p>
+<p id=86b0 class="phone s03"><cite>GeorgeK:</cite> If an other can produce the content in a way that it can be reflowed, we need to explicitly state that<br>
+<span id=1f36>… And if there is a reflowable version, we need that to be identified</span></p>
+<p id=8794 class="phone s08"><cite>Hadrien:</cite> we got in trouble when we added fxl</p>
+<p id=1ef5 class="phone s03"><cite>GeorgeK:</cite> I agree</p>
+</section>
+</main>
+
+
+<address>Minutes manually created (not a transcript), formatted by <a
+href="https://w3c.github.io/scribe2/scribedoc.html"
+>scribe.perl</a> version 244 (Thu Feb 27 01:23:09 2025 UTC).</address>
+
+</body>
+</html>
